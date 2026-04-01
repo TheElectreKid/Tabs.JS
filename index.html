@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Tabs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="tabsection">
+
+    <div class="tabrow">   
+
+        <div class="tab active" data-target="tab1content">
+            <label class="tablabel">Tab 1</label>
+        </div>
+
+        <div class="tab" data-target="tab2content">
+            <label class="tablabel">Tab 2</label>
+        </div>
+
+        <div class="tab" data-target="tab3content">
+            <label class="tablabel">Tab 3</label>
+        </div>
+
+        <div class="tab" data-target="tab4content">
+            <label class="tablabel">Tab 4</label>
+        </div>
+    </div>
+
+    <div class="tabcontentcontainer">
+        <div class="tabcontent " id="tab1content">
+            <h1> Content 1 </h1>
+            <p>Description</p>
+        </div>
+
+        <div class="tabcontent hidden" id="tab2content">
+            <h1> Content 2 </h1>
+            <p>Description</p>
+        </div>
+
+        <div class="tabcontent hidden" id="tab3content">
+            <h1> Content 3 </h1>
+            <p>Description</p>
+        </div>
+
+        <div class="tabcontent hidden" id="tab4content">
+            <h1> Content 4 </h1>
+            <p>Description</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+//JavaScript Tabs
+const tabs = document.querySelectorAll('.tab');
+const tabcontents = document.querySelectorAll('.tabcontent');
+
+tabs.forEach(tab => {
+    tab.addEventListener('click', 
+        () => {
+            const targetId = tab.getAttribute('data-target');
+
+            tabcontents.forEach(tc => tc.classList.add('hidden'));
+
+            tabs.forEach(tbs => tbs.classList.remove('active'));
+
+            tab.classList.add('active');
+            
+            document.getElementById(targetId).classList.remove('hidden');
+
+        }
+    )
+});
+
+</script>
+    
+</body>
+</html>

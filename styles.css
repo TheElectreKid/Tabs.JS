@@ -1,0 +1,65 @@
+
+
+body {
+
+    margin: 1em;
+    padding: 2em;
+    width: 200vh;
+    height: 80vh;
+    background-color: aliceblue;
+}
+
+.tabrow {
+    display: flex;
+    max-width: 100%;
+    width: 60em;
+    justify-self: center;
+    
+
+
+}
+
+.tab {
+    height: 2em;
+    width: 6em;
+    background-color:  rgb(80, 60, 200);
+    align-content: center;
+    text-align: center;
+
+}
+
+.tab:hover{
+    background-color: rgb(125, 108, 237);
+
+}
+
+.tablabel {
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    
+}
+
+.tabcontentcontainer {
+    background-color: slateblue;
+    justify-self: center;
+    height: 38em;
+    width: 60em;
+    padding-top: 1px;
+
+
+}
+
+.tabcontent {
+    margin: 3em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+}
+
+.hidden {
+    display: none;
+}
+
+.tab.active {
+    background-color: slateblue;
+}
